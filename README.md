@@ -1,4 +1,4 @@
-## Merhaba 👋
+## Merhabalar 
 
 Ürün mühendisiyim. Karmaşık alan mantığını saf, test edilebilir fonksiyonlara
 indirip üstüne sade arayüzler kuruyorum. Aşağıdaki dört proje tam olarak bunun
