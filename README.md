@@ -1,44 +1,48 @@
 ## Merhabalar 
 
-Ürün mühendisiyim. Karmaşık alan mantığını saf, test edilebilir fonksiyonlara
-indirip üstüne sade arayüzler kuruyorum. Aşağıdaki dört proje tam olarak bunun
-örneği: her birinde gerçek bir alan problemi, saf TypeScript ile çözülmüş ve
-testle korunmuş.
+Yapay zeka ve otomasyon üzerine ürünler geliştiriyorum.
 
-I build product software. My habit is to push the hard part of a domain into
-pure, testable functions and keep the interface quiet on top. The four projects
-below are exactly that: a real domain problem each, solved in plain TypeScript
-and pinned down by tests.
+Genelde işin zor kısmı arayüzde değil, altındaki hesapta oluyor: vergi
+dilimleri, SLA süreleri, operatörün saniye yuvarlaması, hangi kelimenin kaç
+tıklama getirdiği. O kısmı arayüzden ayırıp test yazmayı, arayüzü de sade
+bırakmayı seviyorum. Aşağıdaki dört proje bunun örneği.
+
+I build AI and automation products. The hard part is usually not the interface
+but the arithmetic underneath it, so I keep that in plain functions with tests
+and let the interface stay quiet. The four projects below are what that looks
+like.
 
 ---
 
 ### Projeler / Projects
 
-| | Ne yapıyor / What it does | Alan mantığı / The interesting part | |
-|---|---|---|---|
-| **[Zirve](https://github.com/akkzylmaz-eng/zirve)** | SEO sıralama takibi ve teknik denetim | Ortalama pozisyon yerine tıklanma eğrisi; yamyamlık tespiti; ulaşılabilirlikle indirgenmiş fırsat skoru | [demo](https://zirve-peach.vercel.app) |
-| **[Seslen](https://github.com/akkzylmaz-eng/seslen)** | Yapay zeka sesli ajan kokpiti | Kapsama oranı; sweep-line ile tepe eşzamanlılık; operatörlerin gerçekte faturaladığı gibi saniye yuvarlama | [demo](https://seslen.vercel.app) |
-| **[Merhaba](https://github.com/akkzylmaz-eng/merhaba)** | Çok kanallı destek kutusu | Mesai saatiyle işleyen SLA; TF-IDF kosinüsle dayanaklı yanıt ve eşik altında devretme; gölgelenen kural tespiti | [demo](https://merhaba-eta.vercel.app) |
-| **[Defter](https://github.com/akkzylmaz-eng/defter)** | Serbest meslek defteri | Kuruş cinsinden tam sayı aritmetiği; dilim dilim gelir vergisi; kümülatif geçici vergi; müşteri gecikmesini öğrenen nakit akışı | [demo](https://defter-eta.vercel.app) |
+**[Zirve](https://github.com/akkzylmaz-eng/zirve)** · [demo](https://zirve-peach.vercel.app)
+SEO sıralama takibi. Ortalama pozisyon yerine tıklanma eğrisiyle puanlıyor,
+kendi sayfalarının birbirini yediği kelimeleri buluyor. 99 test.
 
-Dördünde toplam **394 test**. Hiçbirinde ekrandaki rakam kayıtlı değil; hepsi
-alan fonksiyonlarından üretiliyor.
+**[Seslen](https://github.com/akkzylmaz-eng/seslen)** · [demo](https://seslen.vercel.app)
+Sesli yapay zeka ajanı kokpiti. "Kaç arama açıldı" değil, "kaçını ajan tek
+başına bitirdi" sorusuyla başlıyor. Faturayı operatörlerin gerçekte kestiği
+gibi, minimum ve artış aralığıyla hesaplıyor. 69 test.
 
-394 tests across the four. In none of them is a figure on screen stored: every
-number is derived by the domain layer at render time.
+**[Merhaba](https://github.com/akkzylmaz-eng/merhaba)** · [demo](https://merhaba-eta.vercel.app)
+Dört kanallı destek kutusu. SLA'yı takvimle değil mesai saatiyle sayıyor: cuma
+18:05'te gelip pazartesi 09:05'te yanıtlanan mesaj 63 saat değil 5 dakika
+beklemiştir. Asistan bilgi tabanında karşılığı yoksa cevap üretmiyor. 121 test.
 
----
-
-### Kullandıklarım / What I reach for
-
-`TypeScript` · `Next.js 16` · `React 19` · `Tailwind CSS v4` · `Vitest` · `Node` · `Python`
-
-Ayrıca ticari bir yapay zeka ürünü geliştiriyorum; kaynağı kapalı, ama katkı
-grafiğindeki yeşilin çoğu oradan geliyor.
-
-I am also building a commercial AI product. The source is closed, but most of
-the green on the contribution graph comes from it.
+**[Defter](https://github.com/akkzylmaz-eng/defter)** · [demo](https://defter-eta.vercel.app)
+Serbest meslek defteri. Para kuruş cinsinden tam sayı, gelir vergisi dilim
+dilim, geçici vergi kümülatif. Nakit akışı projeksiyonu her müşterinin gerçek
+ödeme gecikmesini geçmiş faturalarından öğreniyor. 105 test.
 
 ---
 
-📫 [github.com/akkzylmaz-eng](https://github.com/akkzylmaz-eng)
+### Kullandıklarım
+
+`TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `Vitest` · `Node.js` · `Python`
+
+Bir yandan da ticari bir yapay zeka ürünü geliştiriyorum. Kaynağı kapalı ama
+katkı grafiğindeki yeşilin çoğu oradan geliyor.
+
+I am also building a commercial AI product. Closed source, but most of the
+green on the contribution graph comes from it.
