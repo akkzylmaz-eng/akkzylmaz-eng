@@ -1,4 +1,4 @@
-## Merhabalar 
+## Selamlar
 
 Yapay zeka ve otomasyon üzerine ürünler geliştiriyorum.
 
