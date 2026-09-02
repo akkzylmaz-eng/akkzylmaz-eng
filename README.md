@@ -30,6 +30,18 @@ Kendi işini yapan, faturasını kendi kesen, muhasebesini kendi tutan freelance
 dilim, geçici vergi kümülatif. Nakit akışı projeksiyonu her müşterinin gerçek
 ödeme gecikmesini geçmiş faturalarından öğreniyor. 105 test.
 
+**[n8n akışları](https://github.com/akkzylmaz-eng/n8n-workflows)**
+Reklam raporlama, muhasebe ve lead toplamada tekrar eden işleri otomatikleştiren
+yedi n8n akışı. En büyüğü her sabah Meta Graph API'den hesap hesap veri çekip
+Supabase'e yazıyor. Yanında, n8n çıktısını yayınlanabilir hale getiren maskeleme
+betiği: kimlik bilgilerini, canlı webhook adreslerini ve düğümlere dağılmış
+gerçek hesap numaralarını temizliyor.
+
+**[prompt-cost-calculator](https://github.com/akkzylmaz-eng/prompt-cost-calculator)**
+Bir promptun modele gönderilmeden önce ne tutacağını hesaplayan CLI. Token
+sayımını gerçek Claude tokenizer'ıyla yapıyor; yaygın kısayol olan tiktoken
+OpenAI'nin tokenizer'ı ve Claude için sistematik olarak eksik sayıyor.
+
 ---
 
 ### Kullandıklarım
