@@ -31,7 +31,8 @@ Dört kanallı destek kutusu. SLA'yı takvimle değil mesai saatiyle sayıyor: c
 beklemiştir. Asistan bilgi tabanında karşılığı yoksa cevap üretmiyor. 121 test.
 
 **[Defter](https://github.com/akkzylmaz-eng/defter)** · [demo](https://defter-eta.vercel.app)
-Serbest meslek defteri. Para kuruş cinsinden tam sayı, gelir vergisi dilim
+Kendi işini yapan, faturasını kendi kesen, muhasebesini kendi tutan freelance
+çalışanlar için defter. Para kuruş cinsinden tam sayı, gelir vergisi dilim
 dilim, geçici vergi kümülatif. Nakit akışı projeksiyonu her müşterinin gerçek
 ödeme gecikmesini geçmiş faturalarından öğreniyor. 105 test.
 
