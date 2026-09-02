@@ -1,16 +1,10 @@
 ## Selamlar
 
-Yapay zeka ve otomasyon üzerine ürünler geliştiriyorum.
+Veri analizi, raporlama ve yapay zeka ürünleri üzerine çalışıyorum. API'lerle
+uğraşıp tekrar eden sıkıcı işleri otomatikleştiriyorum.
 
-Genelde işin zor kısmı arayüzde değil, altındaki hesapta oluyor: vergi
-dilimleri, SLA süreleri, operatörün saniye yuvarlaması, hangi kelimenin kaç
-tıklama getirdiği. O kısmı arayüzden ayırıp test yazmayı, arayüzü de sade
-bırakmayı seviyorum. Aşağıdaki dört proje bunun örneği.
-
-I build AI and automation products. The hard part is usually not the interface
-but the arithmetic underneath it, so I keep that in plain functions with tests
-and let the interface stay quiet. The four projects below are what that looks
-like.
+I work on data analysis, reporting and AI products. I spend my time with APIs,
+automating the boring stuff.
 
 ---
 
