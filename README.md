@@ -48,8 +48,10 @@ OpenAI'nin tokenizer'ı ve Claude için sistematik olarak eksik sayıyor.
 
 `TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `Vitest` · `Node.js` · `Python`
 
-Bir yandan da ticari bir yapay zeka ürünü geliştiriyorum. Kaynağı kapalı ama
-katkı grafiğindeki yeşilin çoğu oradan geliyor.
+Bir yandan da **[Ship AI Engineer](https://shipaiengineer.com)**'ı geliştiriyorum:
+sıfırdan AI Engineer olmak isteyenler için proje temelli bir eğitim platformu.
+Kaynağı kapalı ama katkı grafiğindeki yeşilin çoğu oradan geliyor.
 
-I am also building a commercial AI product. Closed source, but most of the
-green on the contribution graph comes from it.
+I am also building **[Ship AI Engineer](https://shipaiengineer.com)**, a
+project based platform for becoming an AI Engineer from scratch. Closed source,
+but most of the green on the contribution graph comes from it.
