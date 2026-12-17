@@ -10,6 +10,11 @@ automating the boring stuff.
 
 ### Projeler / Projects
 
+**[AI engineer roadmap](https://github.com/akkzylmaz-eng/ai-engineer-roadmap)** · [Türkçe](https://github.com/akkzylmaz-eng/ai-engineer-roadmap/blob/main/README.tr.md)
+Yapay zeka mühendisi olmak isteyenler için yedi aşamalı yol haritası. API
+anahtarı istemeyen dört Python örneği ve portfolyo şablonu içeriyor. /
+A seven-stage path with four Python examples that need no API key.
+
 **[Zirve](https://github.com/akkzylmaz-eng/zirve)** · [demo](https://zirve-peach.vercel.app)
 SEO sıralama takibi. Ortalama pozisyon yerine tıklanma eğrisiyle puanlıyor,
 kendi sayfalarının birbirini yediği kelimeleri buluyor. 99 test.
