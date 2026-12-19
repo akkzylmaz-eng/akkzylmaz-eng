@@ -15,6 +15,11 @@ Yapay zeka mühendisi olmak isteyenler için yedi aşamalı yol haritası. API
 anahtarı istemeyen dört Python örneği ve portfolyo şablonu içeriyor. /
 A seven-stage path with four Python examples that need no API key.
 
+**[Rusça öğren](https://github.com/akkzylmaz-eng/rusca-ogren)** · **[Kırgızca öğren](https://github.com/akkzylmaz-eng/kirgizca-ogren)**
+Türkçe bilenler için iki ayrı sesli dil rehberi: alfabe, okunuş ve vurgu
+kuralları, ilk ders, diyalog ve cevaplı alıştırmalar. Her kelimeye tıklayınca
+okunuşu çalıyor. / Audio guides to Russian and Kyrgyz for Turkish speakers.
+
 **[Zirve](https://github.com/akkzylmaz-eng/zirve)** · [demo](https://zirve-peach.vercel.app)
 SEO sıralama takibi. Ortalama pozisyon yerine tıklanma eğrisiyle puanlıyor,
 kendi sayfalarının birbirini yediği kelimeleri buluyor. 99 test.
